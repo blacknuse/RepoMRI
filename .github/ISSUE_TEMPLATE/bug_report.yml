@@ -1,0 +1,29 @@
+name: Bug report
+description: Report an incorrect or missing RepoMRI finding
+title: "[bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Include the command you ran and the output that looked wrong.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: RepoMRI version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Main language involved
+      options: [Python, JavaScript, TypeScript, Rust, Go, Other]
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Small reproduction
+      description: Link a public repository or paste the smallest relevant file layout/import statements.
